@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "artifact_type": "kristal_bootstrap_state",
+  "bootstrap_version": "1.2.0-alpha.1",
+  "node_id": "urn:uuid:81066294-7334-5779-90ab-7a44006b17f6",
+  "managed_files": {
+    ".kristal/node.json": "9b9a679ec52c60c21949404f51a713abb3aea12ad1f60748aa6752d1da23d7c6",
+    ".kristal/bindings/github.json": "23888ce05afab4a8a13c5e1124e48e1c6cc19ef5d7451d062b196a40ca6baa3c",
+    ".kristal/capabilities.json": "f48445537d116877b79a58676fb2ecbccbdfb75e246bb2b24fdb41ad1125d0ba"
+  }
+}

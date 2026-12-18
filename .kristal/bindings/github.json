@@ -1,0 +1,45 @@
+{
+  "schema_version": "10.0",
+  "artifact_type": "kristal_host_binding",
+  "binding_id": "github-primary",
+  "node_id": "urn:uuid:81066294-7334-5779-90ab-7a44006b17f6",
+  "profile": {
+    "id": "kristal.host/github",
+    "version": "1.0"
+  },
+  "host": {
+    "provider": "github.com",
+    "account_scope": {
+      "kind": "user",
+      "owner": "Rejean-McCormick"
+    }
+  },
+  "resource": {
+    "kind": "repository",
+    "locator": "github://Rejean-McCormick/kristal-catho",
+    "visibility": "private"
+  },
+  "surfaces": {
+    "source": {
+      "kind": "git",
+      "locator": "https://github.com/Rejean-McCormick/kristal-catho.git"
+    },
+    "publication": {
+      "kind": "github-release",
+      "locator": "github-release://Rejean-McCormick/kristal-catho"
+    },
+    "automation": {
+      "kind": "github-actions",
+      "locator": "github-actions://Rejean-McCormick/kristal-catho"
+    },
+    "discovery": {
+      "kind": "repository-file",
+      "locator": ".kristal/node.json"
+    }
+  },
+  "profile_configuration": {
+    "repository": "kristal-catho",
+    "default_branch": "main",
+    "api_version": "2026-03-10"
+  }
+}
